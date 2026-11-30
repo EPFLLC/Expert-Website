@@ -1,0 +1,30 @@
+# Expert Packaging Factory LLC
+
+> One-Stop solution for industrial packaging. ISO 22000 Certified (Food Safety Management System Certified).
+
+## Company Overview
+- Website: https://expertpackaging.ae
+- Location: New Industrial Area 1785, Umm al Qaiwain, U.A.E.
+- Email: Info@expertpackaging.ae
+- Phone: +971 54 517 8722
+- Markets: UAE, KSA, Oman, China
+
+## Core Pages
+- [Home](https://expertpackaging.ae/)
+- [About Us](https://expertpackaging.ae/about-us)
+- [Services & Products](https://expertpackaging.ae/services)
+- [Contact Us](https://expertpackaging.ae/contact)
+
+## Services & Products
+- [Rotogravure Printing](https://expertpackaging.ae/services/rotogravure-printing): High-precision multi-station rotogravure printing for flexible packaging substrates.
+- [H.S.L Coating](https://expertpackaging.ae/services/h-s-l-coating): Precision heat-seal lacquer coating for foil lids, confectionery wrappers, and pharmaceutical packaging.
+- [Lamination](https://expertpackaging.ae/services/lamination): Multi-layer barrier lamination for protective flexible packaging films, bags, and doy packs.
+- [Die Cutting](https://expertpackaging.ae/services/die-cutting): Automated precision die-cutting and punching for wads, labels, and custom packaging components.
+- [Lidding](https://expertpackaging.ae/products/lidding): Pre-cut embossed or pin-dot aluminum foil lids for dairy, food, beverage, and pharma containers.
+- [Labeling](https://expertpackaging.ae/products/labeling): Custom printed product labels engineered for FMCG, dairy, pharmaceutical, and industrial packaging.
+
+## Machine-Readable Data
+- Sitemap: https://expertpackaging.ae/sitemap.xml
+- Site Config: https://expertpackaging.ae/data/site.json
+- Offerings Catalog: https://expertpackaging.ae/data/offerings.json
+- SEO Metadata: https://expertpackaging.ae/data/seo.json

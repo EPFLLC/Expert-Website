@@ -53,9 +53,21 @@
     return res.json();
   }
 
-  function applySeo(seo, routeKey, offering) {
+  function setMetaTag(attr, key, content) {
+    if (!content) return;
+    let el = document.querySelector(`meta[${attr}="${key}"]`);
+    if (!el) {
+      el = document.createElement("meta");
+      el.setAttribute(attr, key);
+      document.head.appendChild(el);
+    }
+    el.setAttribute("content", content);
+  }
+
+  function applySeo(seo, routeKey, offering, site) {
     const suffix = seo.defaultMeta?.titleSuffix || "";
     const defaultDesc = seo.defaultMeta?.defaultDescription || "";
+    const siteUrl = (seo.siteUrl || window.location.origin).replace(/\/+$/, "");
     let title = "";
     let description = defaultDesc;
 
@@ -72,13 +84,73 @@
       document.title = title;
     }
 
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement("meta");
-      metaDesc.setAttribute("name", "description");
-      document.head.appendChild(metaDesc);
+    const canonicalUrl = `${siteUrl}${routeKey === "/" ? "/" : routeKey}`;
+    const ogImagePath = offering?.image || seo.defaultMeta?.defaultImage || "";
+    const ogImage = ogImagePath.startsWith("http")
+      ? ogImagePath
+      : ogImagePath
+      ? `${siteUrl}${ogImagePath}`
+      : "";
+
+    setMetaTag("name", "description", description);
+    setMetaTag("property", "og:title", title || document.title);
+    setMetaTag("property", "og:description", description);
+    setMetaTag("property", "og:type", seo.defaultMeta?.ogType || "website");
+    setMetaTag("property", "og:url", canonicalUrl);
+    if (site?.brand?.name) {
+      setMetaTag("property", "og:site_name", site.brand.name);
     }
-    metaDesc.setAttribute("content", description);
+    if (ogImage) {
+      setMetaTag("property", "og:image", ogImage);
+    }
+    setMetaTag(
+      "name",
+      "twitter:card",
+      seo.defaultMeta?.twitterCard || "summary_large_image"
+    );
+    setMetaTag("name", "twitter:title", title || document.title);
+    setMetaTag("name", "twitter:description", description);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", canonicalUrl);
+
+    if (site) {
+      const ldJson = {
+        "@context": "https://schema.org",
+        "@type": offering ? "Service" : "Organization",
+        name: offering ? offering.title : site.brand.name,
+        description,
+        url: canonicalUrl
+      };
+      if (!offering) {
+        ldJson.email = site.contact?.emails?.primary;
+        ldJson.telephone = site.contact?.phones?.secondary;
+        ldJson.address = {
+          "@type": "PostalAddress",
+          streetAddress: site.contact?.address?.line1,
+          addressLocality: site.contact?.address?.city,
+          addressCountry: site.contact?.address?.country
+        };
+      } else {
+        ldJson.provider = {
+          "@type": "Organization",
+          name: site.brand.name,
+          url: siteUrl
+        };
+      }
+      let ldScript = document.querySelector('script[type="application/ld+json"]');
+      if (!ldScript) {
+        ldScript = document.createElement("script");
+        ldScript.setAttribute("type", "application/ld+json");
+        document.head.appendChild(ldScript);
+      }
+      ldScript.textContent = JSON.stringify(ldJson);
+    }
   }
 
   function groupOfferingsByCategory(offerings) {
@@ -1328,7 +1400,7 @@
         ? "detail"
         : ROUTE_PAGE_MAP[currentRoute] || "detail";
 
-      applySeo(seo, currentRoute, activeOffering);
+      applySeo(seo, currentRoute, activeOffering, site);
       renderHeader(site, offerings, currentRoute);
 
       const data = { site, home, pages, offerings, seo };

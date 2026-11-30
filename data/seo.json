@@ -1,12 +1,16 @@
 {
+  "siteUrl": "https://expertpackaging.ae",
   "defaultMeta": {
     "titleSuffix": " | Expert Packaging Factory LLC",
-    "defaultDescription": "ISO 22000 certified industrial and flexible packaging manufacturer in Umm Al Qaiwain, U.A.E. Specializing in rotogravure printing, H.S.L coating, lamination, die cutting, bag making, lidding, and filling lines."
+    "defaultDescription": "ISO 22000 certified industrial and flexible packaging manufacturer in Umm Al Qaiwain, U.A.E. Specializing in rotogravure printing, H.S.L coating, lamination, die cutting, lidding, and labeling.",
+    "defaultImage": "/assets/images/full-logo.svg",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
   },
   "routes": {
     "/": {
       "title": "Expert Packaging Factory LLC | Industrial & Flexible Packaging U.A.E.",
-      "description": "One-stop solution for industrial packaging in Umm Al Qaiwain, U.A.E. ISO 22000 certified rotogravure printing, H.S.L coating, lamination, lidding, and pouches."
+      "description": "One-stop solution for industrial packaging in Umm Al Qaiwain, U.A.E. ISO 22000 certified rotogravure printing, H.S.L coating, lamination, lidding, and labeling."
     },
     "/about-us": {
       "title": "About Us",
@@ -18,7 +22,7 @@
     },
     "/contact": {
       "title": "Contact Us",
-      "description": "Contact Expert Packaging Factory LLC at New Industrial Area 1785, Umm al Qaiwain, U.A.E. or email Info@expertpackaging.ae."
+      "description": "Contact Expert Packaging Factory LLC at New Industrial Area 1785, Umm al Qaiwain, U.A.E., call +971 54 517 8722, or email Info@expertpackaging.ae."
     }
   },
   "legacyRouteRedirects": [

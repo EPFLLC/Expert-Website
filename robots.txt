@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://expertpackaging.ae/sitemap.xml
+# AI & Agent Discovery: https://expertpackaging.ae/agent.txt | https://expertpackaging.ae/llms.txt
