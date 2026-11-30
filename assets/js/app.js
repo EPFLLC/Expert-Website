@@ -1317,12 +1317,16 @@
         return;
       }
 
-      const pageType = document.body.dataset.page || "home";
-      const explicitSlug = document.body.dataset.slug || "";
-      const activeOffering =
-        explicitSlug
-          ? offerings.find((o) => o.slug === explicitSlug)
-          : offerings.find((o) => o.route === currentRoute);
+      const ROUTE_PAGE_MAP = {
+        "/": "home",
+        "/about-us": "about",
+        "/services": "services",
+        "/contact": "contact"
+      };
+      const activeOffering = offerings.find((o) => o.route === currentRoute);
+      const pageType = activeOffering
+        ? "detail"
+        : ROUTE_PAGE_MAP[currentRoute] || "detail";
 
       applySeo(seo, currentRoute, activeOffering);
       renderHeader(site, offerings, currentRoute);

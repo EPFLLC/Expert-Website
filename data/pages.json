@@ -116,20 +116,6 @@
       "emailLabel": "Email Address",
       "phoneLabel": "Phone Number",
       "certificationLabel": "Quality Certification"
-    },
-    "form": {
-      "headline": "Send Us an Inquiry",
-      "submitLabel": "Submit Inquiry",
-      "successMessage": "Thank you. Your inquiry has been sent to our team.",
-      "selectPlaceholder": "Select a service or product...",
-      "fields": [
-        { "name": "fullName", "label": "Full Name", "type": "text", "required": true },
-        { "name": "companyName", "label": "Company Name", "type": "text", "required": false },
-        { "name": "email", "label": "Work Email", "type": "email", "required": true },
-        { "name": "phone", "label": "Phone Number", "type": "tel", "required": true },
-        { "name": "serviceInterest", "label": "Service / Product of Interest", "type": "select", "source": "offerings.title", "required": true },
-        { "name": "message", "label": "Project Specifications & Message", "type": "textarea", "required": true }
-      ]
     }
   }
 }

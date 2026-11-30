@@ -82,17 +82,20 @@ const server = http.createServer((req, res) => {
   }
 
   const filePath = resolveFile(pathname === "/" ? "/index.html" : pathname);
-  if (!filePath) {
+  const targetFile =
+    filePath || (!path.extname(pathname) ? path.join(rootDir, "index.html") : null);
+
+  if (!targetFile) {
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("404 Not Found");
     return;
   }
 
-  const ext = path.extname(filePath).toLowerCase();
+  const ext = path.extname(targetFile).toLowerCase();
   res.writeHead(200, {
     "Content-Type": MIME_TYPES[ext] || "application/octet-stream"
   });
-  fs.createReadStream(filePath).pipe(res);
+  fs.createReadStream(targetFile).pipe(res);
 });
 
 server.listen(port, () => {

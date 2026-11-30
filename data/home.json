@@ -19,7 +19,6 @@
       "slides": [
         {
           "id": "product-labeling",
-          "badgeText": "ISO 22000 Certified Facility",
           "eyebrow": "Product Labeling",
           "headline": "High-Clarity Custom Product Labels",
           "subheadline": "Durable, precision-printed labels engineered for FMCG, dairy, pharmaceutical, and industrial packaging lines.",
@@ -36,7 +35,6 @@
         },
         {
           "id": "aluminum-lidding",
-          "badgeText": "H.S.L Coated Aluminum Foil",
           "eyebrow": "Aluminum Foil Lidding",
           "headline": "Pre-Cut Embossed & Pin-Dot Foil Lids",
           "subheadline": "Precision die-cut aluminum lids with uniform heat-seal lacquer coating for dairy, yogurt, water, and pharma containers.",
@@ -53,7 +51,6 @@
         },
         {
           "id": "stickers-converting",
-          "badgeText": "Rotomac / Bobst (Switzerland)",
           "eyebrow": "Stickers & Die-Cutting",
           "headline": "Precision Printed Stickers & Custom Converting",
           "subheadline": "Automated die-cutting, multi-station rotogravure printing, and multi-layer lamination for standout shelf branding.",
