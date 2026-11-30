@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "Expert Packaging Factory LLC",
+    "shortName": "Expert Packaging",
+    "tagline": "One-Stop solution for industrial packaging",
+    "logo": {
+      "src": "/assets/images/logo.svg",
+      "fullSrc": "/assets/images/full-logo.svg",
+      "verticalSrc": "/assets/images/vertical-logo.svg",
+      "alt": "Expert Packaging Factory LLC Logo"
+    }
+  },
+  "contact": {
+    "address": {
+      "line1": "New Industrial Area 1785",
+      "city": "Umm al Quwain",
+      "country": "U.A.E.",
+      "full": "New Industrial Area 1785, Umm al Quwain, U.A.E."
+    },
+    "emails": {
+      "primary": "Info@expertpackaging.ae"
+    },
+    "phones": {
+      "secondary": "+971 558524533"
+    }
+  },
+  "certifications": [
+    {
+      "id": "iso-22000",
+      "name": "ISO 22000 Certified",
+      "description": "Food Safety Management System Certified",
+      "certificatePdf": "/assets/docs/iso-22000-certificate.pdf"
+    }
+  ],
+  "downloads": [
+    {
+      "id": "company-brochure",
+      "label": "Our Brochure PDF",
+      "fileUrl": "/assets/docs/expert-packaging-brochure.pdf",
+      "fileType": "PDF"
+    },
+    {
+      "id": "iso-certificates",
+      "label": "Our ISO Certificates",
+      "fileUrl": "/assets/docs/iso-22000-certificate.pdf",
+      "fileType": "PDF"
+    }
+  ],
+  "navigation": {
+    "header": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about-us" },
+      { "label": "Services & Products", "href": "/services", "hasDropdown": true },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "footerQuickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about-us" },
+      { "label": "Services Overview", "href": "/services" },
+      { "label": "Contact Us", "href": "/contact" }
+    ],
+    "categoryLabels": {
+      "converting": "Converting & Printing Services",
+      "products": "Packaging Products",
+      "machinery": "Filling Line Machinery"
+    }
+  },
+  "globalCta": {
+    "eyebrow": "Get in Touch",
+    "headline": "Integrated Sustainable Solutions for Small, Midsize, and Large Corporate Entities",
+    "buttonLabel": "Contact Us Today",
+    "buttonHref": "/contact"
+  },
+  "footer": {
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services & Products",
+    "contactTitle": "Contact Information",
+    "copyright": "© 2026 Expert Packaging Factory LLC. All rights reserved."
+  },
+  "uiLabels": {
+    "sidebarMenuTitle": "View Our Products & Services",
+    "downloadsTitle": "Downloads",
+    "applicationsTitle": "Applications & Sectors",
+    "outputsTitle": "Formats & Outputs",
+    "substratesTitle": "Supported Substrates",
+    "equipmentTitle": "Machinery & Equipment",
+    "requestQuoteLabel": "Request a Quote",
+    "learnMoreLabel": "Read More",
+    "menuToggleLabel": "Toggle navigation menu",
+    "breadcrumbHome": "Home",
+    "breadcrumbServices": "Services & Products",
+    "notFoundTitle": "Offering Not Found",
+    "notFoundDescription": "The requested service, product, or machinery line could not be found.",
+    "backToServicesLabel": "Back to Services & Products"
+  }
+}

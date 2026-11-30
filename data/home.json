@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "headline": "One-Stop Solution for Industrial Packaging",
+    "subheadline": "Specializing in innovative solutions to manufacturers' packaging challenges.",
+    "badgeText": "ISO 22000 Certified Facility",
+    "backgroundImage": "/assets/images/hero-industrial-packaging.jpg",
+    "primaryCta": {
+      "label": "Explore Services",
+      "href": "/services"
+    },
+    "secondaryCta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "carousel": {
+      "autoplayMs": 5500,
+      "prevLabel": "Previous slide",
+      "nextLabel": "Next slide",
+      "slides": [
+        {
+          "id": "product-labeling",
+          "badgeText": "ISO 22000 Certified Facility",
+          "eyebrow": "Product Labeling",
+          "headline": "High-Clarity Custom Product Labels",
+          "subheadline": "Durable, precision-printed labels engineered for FMCG, dairy, pharmaceutical, and industrial packaging lines.",
+          "image": "/assets/images/label.jpeg",
+          "imageAlt": "Custom printed product labels by Expert Packaging Factory LLC",
+          "primaryCta": { "label": "Explore Labeling", "href": "/products/labeling" },
+          "secondaryCta": { "label": "Request a Quote", "href": "/contact?service=labeling" },
+          "highlights": [
+            "FMCG, Dairy & Pharma Compliance",
+            "High-Definition Gravure Clarity",
+            "Custom Roll & Die-Cut Formats"
+          ],
+          "accent": "cyan"
+        },
+        {
+          "id": "aluminum-lidding",
+          "badgeText": "H.S.L Coated Aluminum Foil",
+          "eyebrow": "Aluminum Foil Lidding",
+          "headline": "Pre-Cut Embossed & Pin-Dot Foil Lids",
+          "subheadline": "Precision die-cut aluminum lids with uniform heat-seal lacquer coating for dairy, yogurt, water, and pharma containers.",
+          "image": "/assets/images/lids.jpeg",
+          "imageAlt": "Pre-cut embossed and pin-dot aluminum foil lids",
+          "primaryCta": { "label": "Explore Lidding", "href": "/products/lidding" },
+          "secondaryCta": { "label": "H.S.L Coating", "href": "/services/h-s-l-coating" },
+          "highlights": [
+            "Embossed & Pin-Dot Finishes",
+            "Reliable Heat-Seal Integrity",
+            "Dairy, Beverage & Pharma Containers"
+          ],
+          "accent": "magenta"
+        },
+        {
+          "id": "stickers-converting",
+          "badgeText": "Rotomac / Bobst (Switzerland)",
+          "eyebrow": "Stickers & Die-Cutting",
+          "headline": "Precision Printed Stickers & Custom Converting",
+          "subheadline": "Automated die-cutting, multi-station rotogravure printing, and multi-layer lamination for standout shelf branding.",
+          "image": "/assets/images/sticker.jpeg",
+          "imageAlt": "Custom printed stickers and die-cut packaging solutions",
+          "primaryCta": { "label": "Die Cutting Services", "href": "/services/die-cutting" },
+          "secondaryCta": { "label": "All Services & Products", "href": "/services" },
+          "highlights": [
+            "Automated Precision Die-Cutting",
+            "Multi-Station Gravure Presses",
+            "Film, Foil, Laminates & Paper"
+          ],
+          "accent": "yellow"
+        }
+      ]
+    }
+  },
+  "featuredServicesSection": {
+    "eyebrow": "Core Capabilities",
+    "headline": "Our Featured Packaging Solutions",
+    "description": "High-precision converting, printing, and packaging solutions engineered for food, dairy, beverage, and pharmaceutical manufacturers.",
+    "featuredSlugs": [
+      "rotogravure-printing",
+      "h-s-l-coating",
+      "lidding",
+      "bag-making"
+    ],
+    "cardButtonLabel": "Read More"
+  },
+  "aboutHighlight": {
+    "eyebrow": "Who We Are",
+    "headline": "Integrated Sustainable Solutions for SMEs & Large Enterprises",
+    "description": "Based in Umm Al Qaiwain, U.A.E., Expert Packaging Factory LLC delivers end-to-end flexible packaging, lidding, labeling, and filling line solutions backed by modern machinery and highly trained personnel.",
+    "certificationCallout": "Expert Packaging is ISO 22000 certified.",
+    "highlights": [
+      "Modern converting and printing machinery",
+      "ISO 22000 food safety compliance",
+      "Highly trained technical personnel",
+      "Dedicated technical consultation"
+    ],
+    "stats": [
+      { "value": "9", "label": "Specialized Lines" },
+      { "value": "ISO 22000", "label": "Food Safety Certified" },
+      { "value": "U.A.E.", "label": "Umm Al Qaiwain Facility" }
+    ],
+    "cta": {
+      "label": "Learn More About Us",
+      "href": "/about-us"
+    }
+  },
+  "allOfferingsSection": {
+    "eyebrow": "Complete Portfolio",
+    "headline": "Services, Products & Machinery Lines",
+    "description": "Comprehensive flexible packaging and filling line solutions tailored to industrial specifications."
+  },
+  "kpiSection": {
+    "eyebrow": "Global Reach & Scale",
+    "headline": "Operations & Production Milestones",
+    "operations": {
+      "value": "4",
+      "label": "Countries of Operation",
+      "countries": ["UAE", "KSA", "Oman", "China"]
+    },
+    "counters": [
+      { "value": 500, "suffix": "+", "label": "Clients" },
+      { "value": 100, "suffix": "%", "label": "Quality Commitment" },
+      { "value": 1000, "suffix": " Million+", "label": "Prints" }
+    ]
+  }
+}

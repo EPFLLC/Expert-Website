@@ -1,0 +1,135 @@
+{
+  "aboutUs": {
+    "hero": {
+      "eyebrow": "About Us",
+      "headline": "We Provide World-Class Packaging Solutions",
+      "subheadline": "Integrated Sustainable Solutions for Small, Midsize, and Large Corporate Entities"
+    },
+    "overview": {
+      "headline": "Industrial Packaging Excellence in the U.A.E.",
+      "paragraphs": [
+        "Expert Packaging Factory LLC operates out of New Industrial Area 1785, Umm al Qaiwain, U.A.E., serving small and medium-scale enterprises (SMEs) as well as large corporate organizations.",
+        "We combine modern converting and printing machinery with strict food-safety compliance under ISO 22000 to solve complex industrial packaging requirements."
+      ]
+    },
+    "pillarsSection": {
+      "eyebrow": "Our Advantage",
+      "headline": "Why Choose Expert Packaging",
+      "items": [
+        {
+          "id": "best-choice",
+          "title": "Best Choice",
+          "description": "Tailored flexible packaging and filling solutions designed around client specifications."
+        },
+        {
+          "id": "modern-machinery",
+          "title": "Modern Machinery",
+          "description": "Equipped with high-precision multi-station lines including Rotomac / Bobst (Switzerland) presses."
+        },
+        {
+          "id": "qualified-professionals",
+          "title": "Qualified Professionals",
+          "description": "Operated by highly trained technical personnel ensuring consistent print and converting accuracy."
+        },
+        {
+          "id": "customer-support",
+          "title": "Customer Support",
+          "description": "Dedicated technical consultation from substrate selection through final delivery."
+        }
+      ]
+    }
+  },
+  "servicesOverview": {
+    "hero": {
+      "eyebrow": "What We Do",
+      "headline": "Flexible Packaging & Industrial Solutions",
+      "subheadline": "Our Products Meet Your Requirement"
+    },
+    "catalogSection": {
+      "eyebrow": "Capabilities",
+      "headline": "Explore Our 9 Offerings",
+      "description": "From multi-station rotogravure printing and H.S.L coating to turnkey PET and 5-gallon filling lines."
+    },
+    "sustainabilityPillars": {
+      "eyebrow": "Compliance & Care",
+      "headline": "Quality & Sustainability Standards",
+      "items": [
+        {
+          "id": "product-sustainability",
+          "title": "Product Sustainability",
+          "description": "Engineered packaging structures focused on material efficiency and sustainable progress."
+        },
+        {
+          "id": "value-chain",
+          "title": "Value Chain Collaboration",
+          "description": "Close coordination with suppliers and manufacturers across FMCG, dairy, food, and pharma."
+        },
+        {
+          "id": "quality",
+          "title": "Quality",
+          "description": "Strict quality assurance governed by ISO 22000 food safety management protocols."
+        },
+        {
+          "id": "hsse",
+          "title": "Health, Safety, Security, and Environment (HSSE)",
+          "description": "Full operational adherence to workplace safety, hygiene, and environmental standards."
+        }
+      ]
+    },
+    "processPillars": {
+      "eyebrow": "How We Deliver",
+      "headline": "Our Operational Process",
+      "items": [
+        {
+          "id": "manufacturing-process",
+          "title": "Manufacturing Process",
+          "description": "End-to-end in-house printing, coating, lamination, die-cutting, and pouch converting."
+        },
+        {
+          "id": "qualified-personnel",
+          "title": "Qualified Personnel",
+          "description": "Experienced operators and quality control specialists at every production stage."
+        },
+        {
+          "id": "on-time-delivery",
+          "title": "On-Time Delivery",
+          "description": "Reliable production scheduling and logistics across the U.A.E. and regional markets."
+        },
+        {
+          "id": "product-branding",
+          "title": "Product Branding",
+          "description": "High-definition rotogravure printing and finishing to elevate shelf presence."
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "eyebrow": "Contact Us",
+      "headline": "Expert Packaging Factory LLC",
+      "subheadline": "We Love To Hear From You"
+    },
+    "infoSection": {
+      "headline": "Reach Our Team",
+      "description": "Have a custom packaging specification or machinery inquiry? Contact our Umm Al Qaiwain facility directly or submit the inquiry form.",
+      "addressLabel": "Factory Address",
+      "emailLabel": "Email Address",
+      "phoneLabel": "Phone Number",
+      "certificationLabel": "Quality Certification"
+    },
+    "form": {
+      "headline": "Send Us an Inquiry",
+      "submitLabel": "Submit Inquiry",
+      "successMessage": "Thank you. Your inquiry has been sent to our team.",
+      "selectPlaceholder": "Select a service or product...",
+      "fields": [
+        { "name": "fullName", "label": "Full Name", "type": "text", "required": true },
+        { "name": "companyName", "label": "Company Name", "type": "text", "required": false },
+        { "name": "email", "label": "Work Email", "type": "email", "required": true },
+        { "name": "phone", "label": "Phone Number", "type": "tel", "required": true },
+        { "name": "serviceInterest", "label": "Service / Product of Interest", "type": "select", "source": "offerings.title", "required": true },
+        { "name": "message", "label": "Project Specifications & Message", "type": "textarea", "required": true }
+      ]
+    }
+  }
+}
