@@ -1090,30 +1090,11 @@
 
     let current = 0;
     let timer = null;
-    let progressTween = null;
-    const autoplayMs = Number(hero.dataset.autoplay) || 5500;
-    const gsap = window.gsap;
+    const autoplayMs = Number(hero.dataset.autoplay) || 3000;
+    hero.style.setProperty("--autoplay-ms", `${autoplayMs}ms`);
     const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
-
-    function animateProgress(index) {
-      dots.forEach((dot) => {
-        const bar = dot.querySelector(".hero-dot-progress");
-        if (bar && gsap) {
-          gsap.killTweensOf(bar);
-          gsap.set(bar, { scaleX: 0 });
-        }
-      });
-      const activeBar = dots[index]?.querySelector(".hero-dot-progress");
-      if (activeBar && gsap && !reducedMotion) {
-        progressTween = gsap.to(activeBar, {
-          scaleX: 1,
-          duration: autoplayMs / 1000,
-          ease: "none"
-        });
-      }
-    }
 
     function goTo(nextIndex) {
       const targetIndex = (nextIndex + slides.length) % slides.length;
@@ -1133,18 +1114,19 @@
       dots[targetIndex]?.setAttribute("aria-current", "true");
       current = targetIndex;
 
+      const gsap = window.gsap;
       if (gsap && !reducedMotion) {
         const textTargets = nextSlide.querySelectorAll(
           ".hero-title, .hero-subheadline, .hero-actions, .hero-highlights li, .hero-media-frame"
         );
         gsap.fromTo(
           textTargets,
-          { y: 18, opacity: 0 },
+          { y: 14, opacity: 0 },
           {
             y: 0,
             opacity: 1,
-            duration: 0.55,
-            stagger: 0.06,
+            duration: 0.35,
+            stagger: 0.04,
             ease: "power3.out",
             clearProps: "transform,opacity"
           }
@@ -1159,21 +1141,15 @@
         clearTimeout(timer);
         timer = null;
       }
-      if (progressTween) {
-        progressTween.kill();
-        progressTween = null;
-      }
+      hero.classList.add("is-paused");
     }
 
     function startAutoplay() {
       stopAutoplay();
       if (reducedMotion || userPaused || hovering || focused) {
-        dots.forEach((dot) => {
-          const bar = dot.querySelector(".hero-dot-progress");
-          if (bar && gsap) gsap.set(bar, { scaleX: 0 });
-        });
+        hero.classList.add("is-paused");
       } else {
-        animateProgress(current);
+        hero.classList.remove("is-paused");
         timer = setTimeout(() => goTo(current + 1), autoplayMs);
       }
     }
@@ -1198,8 +1174,11 @@
       });
     }
 
-    hero.addEventListener("mouseenter", () => { hovering = true; stopAutoplay(); });
-    hero.addEventListener("mouseleave", () => { hovering = false; startAutoplay(); });
+    const controls = hero.querySelector(".hero-carousel-controls");
+    if (controls) {
+      controls.addEventListener("mouseenter", () => { hovering = true; stopAutoplay(); });
+      controls.addEventListener("mouseleave", () => { hovering = false; startAutoplay(); });
+    }
     hero.addEventListener("focusin", (e) => {
       if (!e.target.matches(":focus-visible")) return;
       focused = true;
@@ -1422,8 +1401,8 @@
       }
 
       renderFooter(site, offerings);
-      await initAnimations();
       initHeroCarousel();
+      await initAnimations();
     } catch (err) {
       console.error("Failed to hydrate page from JSON:", err);
     }
