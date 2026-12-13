@@ -13,7 +13,7 @@
       "href": "/contact"
     },
     "carousel": {
-      "autoplayMs": 3000,
+      "autoplayMs": 5000,
       "prevLabel": "Previous slide",
       "nextLabel": "Next slide",
       "slides": [
@@ -24,8 +24,14 @@
           "subheadline": "Durable, precision-printed labels engineered for FMCG, dairy, pharmaceutical, and industrial packaging lines.",
           "image": "/assets/images/1.png",
           "imageAlt": "Custom printed product labels by Expert Packaging Factory LLC",
-          "primaryCta": { "label": "Explore Labeling", "href": "/products/labeling" },
-          "secondaryCta": { "label": "Request a Quote", "href": "/contact?service=labeling" },
+          "primaryCta": {
+            "label": "Explore Labeling",
+            "href": "/products/labeling"
+          },
+          "secondaryCta": {
+            "label": "Request a Quote",
+            "href": "/contact?service=labeling"
+          },
           "highlights": [
             "FMCG, Dairy & Pharma Compliance",
             "High-Definition Gravure Clarity",
@@ -40,8 +46,14 @@
           "subheadline": "Precision die-cut aluminum lids with uniform heat-seal lacquer coating for dairy, yogurt, water, and pharma containers.",
           "image": "/assets/images/2.png",
           "imageAlt": "Pre-cut embossed and pin-dot aluminum foil lids",
-          "primaryCta": { "label": "Explore Lidding", "href": "/products/lidding" },
-          "secondaryCta": { "label": "H.S.L Coating", "href": "/services/h-s-l-coating" },
+          "primaryCta": {
+            "label": "Explore Lidding",
+            "href": "/products/lidding"
+          },
+          "secondaryCta": {
+            "label": "H.S.L Coating",
+            "href": "/services/h-s-l-coating"
+          },
           "highlights": [
             "Embossed & Pin-Dot Finishes",
             "Reliable Heat-Seal Integrity",
@@ -56,8 +68,14 @@
           "subheadline": "Automated die-cutting, multi-station rotogravure printing, and multi-layer lamination for standout shelf branding.",
           "image": "/assets/images/3.png",
           "imageAlt": "Custom printed stickers and die-cut packaging solutions",
-          "primaryCta": { "label": "Die Cutting Services", "href": "/services/die-cutting" },
-          "secondaryCta": { "label": "All Services & Products", "href": "/services" },
+          "primaryCta": {
+            "label": "Die Cutting Services",
+            "href": "/services/die-cutting"
+          },
+          "secondaryCta": {
+            "label": "All Services & Products",
+            "href": "/services"
+          },
           "highlights": [
             "Automated Precision Die-Cutting",
             "Multi-Station Gravure Presses",
@@ -92,9 +110,18 @@
       "Dedicated technical consultation"
     ],
     "stats": [
-      { "value": "9", "label": "Specialized Lines" },
-      { "value": "ISO 22000", "label": "Food Safety Certified" },
-      { "value": "U.A.E.", "label": "Umm Al Qaiwain Facility" }
+      {
+        "value": "9",
+        "label": "Specialized Lines"
+      },
+      {
+        "value": "ISO 22000",
+        "label": "Food Safety Certified"
+      },
+      {
+        "value": "U.A.E.",
+        "label": "Umm Al Qaiwain Facility"
+      }
     ],
     "cta": {
       "label": "Learn More About Us",
@@ -112,12 +139,29 @@
     "operations": {
       "value": "4",
       "label": "Countries of Operation",
-      "countries": ["UAE", "KSA", "Oman", "China"]
+      "countries": [
+        "UAE",
+        "KSA",
+        "Oman",
+        "China"
+      ]
     },
     "counters": [
-      { "value": 500, "suffix": "+", "label": "Clients" },
-      { "value": 100, "suffix": "%", "label": "Quality Commitment" },
-      { "value": 1000, "suffix": " Million+", "label": "Prints" }
+      {
+        "value": 500,
+        "suffix": "+",
+        "label": "Clients"
+      },
+      {
+        "value": 100,
+        "suffix": "%",
+        "label": "Quality Commitment"
+      },
+      {
+        "value": 1000,
+        "suffix": " Million+",
+        "label": "Prints"
+      }
     ]
   }
 }
